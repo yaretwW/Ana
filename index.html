@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Ti 💖</title>
+
+<style>
+body{
+    background: linear-gradient(to right, #ff9a9e, #fecfef);
+    text-align:center;
+    font-family: Arial, sans-serif;
+    padding-top:80px;
+    overflow:hidden;
+}
+
+h1{
+    font-size:45px;
+    color:white;
+}
+
+h2{
+    color:white;
+}
+
+button{
+    font-size:22px;
+    padding:12px 30px;
+    margin:15px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#si{
+    background-color:#ff4d6d;
+    color:white;
+}
+
+#si:hover{
+    background-color:#ff1e4d;
+    transform:scale(1.1);
+}
+
+#no{
+    background-color:#444;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Hola mi amor 💕</h1>
+<h2>Desde que llegaste a mi vida todo es más bonito 🌹</h2>
+<h2>Eres mi persona favorita, mi sonrisa diaria y mi paz 🥰</h2>
+
+<br><br>
+
+<h1>¿Quieres ser mi San Valentín? 💖</h1>
+
+<button id="si" onclick="aceptar()">Sí 💘</button>
+<button id="no" onclick="eliminarNo()">No 💔</button>
+
+<h2 id="mensaje"></h2>
+
+<script>
